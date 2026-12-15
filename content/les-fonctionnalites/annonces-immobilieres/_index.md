@@ -5,7 +5,7 @@ title: Annonces immobilières
 description: Création de fiches détaillées (lieu, informations, diagnostic DPE et GES, galerie photos…).
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116550/174.Project_zkpzc1.svg
-hero: 
+hero:
   title: Annonces immobilières
   text: Création de fiches détaillées (lieu, informations, diagnostic DPE et GES, galerie photos…).
   image:
