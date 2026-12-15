@@ -13,7 +13,8 @@ hero:
 show_list: false
 blocks:
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     title: Les annonces immobilières
     text: Création de fiches détaillées (lieu, informations, diagnostic DPE et GES, galerie photos…).
     image:
@@ -22,7 +23,8 @@ blocks:
       text: En savoir plus
       url: /les-fonctionnalites/annonces-immobilieres/
   - type: editorial
-    direction: ltr
+    ui:
+      direction: ltr
     title: Présentation de l’agence
     text: Lieu(x), contacts et informations.
     image:
@@ -31,7 +33,8 @@ blocks:
       text: En savoir plus
       url: /les-fonctionnalites/agence/
   - type: editorial
-    direction: rtl
+    ui:
+      direction: rtl
     title: Présentation de l’équipe
     text: Vous avez la possibilité de présenter chacun de vos collaborateurs…
     image:

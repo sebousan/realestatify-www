@@ -5,7 +5,7 @@ title: Présentation de l’équipe
 description: Vous avez la possibilité de présenter chacun de vos collaborateurs…
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116599/183.Teaming-Up_ucexhi.svg
-hero: 
+hero:
   title: Présentation de l’équipe
   text: Vous avez la possibilité de présenter chacun de vos collaborateurs…
   image:

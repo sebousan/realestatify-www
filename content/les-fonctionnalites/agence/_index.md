@@ -5,7 +5,7 @@ title: Présentation de l’agence
 description: Lieu(x), contacts et informations.
 image:
   src: https://res.cloudinary.com/uncinq/image/upload/v1758116606/188.Buildings_yqccmw.svg
-hero: 
+hero:
   title: Présentation de l’agence
   text: Lieu(x), contacts et informations.
   image:

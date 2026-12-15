@@ -13,8 +13,8 @@ hero:
 blocks:
 
   - type: editorial
-    background: false
-    direction: rtl
+    ui:
+      direction: rtl
     surtitle: Tarifs
     title: Installation à partir de 1 800 € HT
     text: >-
@@ -36,10 +36,11 @@ blocks:
       src: https://res.cloudinary.com/uncinq/image/upload/v1758117377/541.Meditation-Moment_eu5c1h.svg
 
   - type: comparison
+    ui:
+      column: 3
     heading:
       surtitle: Forfaits 
       title: Un site Web de grande qualité à un prix adapté à la taille de votre agence
-    column: 3
     items:
       - title: Pack Indépendant
         text: Pour un agent immobilier indépendant.
@@ -49,25 +50,25 @@ blocks:
           text: HT et prélevé chaque mois (ou facturé une fois par an)
         arguments:
           - text: Licence Realestatify
-            icon: patch-check
+            icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
           - text: Sécurisé maximale
             icon: shield-check
           - text: Responsive
-            icon: phone
+            icon: smartphone
           - text: Référencement soigné
-            icon: search-heart
+            icon: search-check
           - text: Accessible à tous
-            icon: universal-access-circle
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
-            icon: tree
+            icon: tree-deciduous
           - text: Maintenance du site Web
-            icon: clock-history
+            icon: rotate-cw-clock
           - text: Support technique
-            icon: hand-thumbs-up
+            icon: thumbs-up
           - text: Actualité
             icon: check
           - text: Annonces Immobilères
@@ -87,25 +88,25 @@ blocks:
           text: HT et prélevé chaque mois (ou facturé une fois par an)
         arguments:
           - text: Licence Realestatify
-            icon: patch-check
+            icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
           - text: Sécurisé maximale
             icon: shield-check
           - text: Responsive
-            icon: phone
+            icon: smartphone
           - text: Référencement soigné
-            icon: search-heart
+            icon: search-check
           - text: Accessible à tous
-            icon: universal-access-circle
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
-            icon: tree
+            icon: tree-deciduous
           - text: Maintenance du site Web
-            icon: clock-history
+            icon: rotate-cw-clock
           - text: Support technique
-            icon: hand-thumbs-up
+            icon: thumbs-up
           - text: Actualité
             icon: check
           - text: Annonces Immobilères
@@ -127,25 +128,25 @@ blocks:
           text: HT et prélevé chaque mois (ou facturé une fois par an)
         arguments:
           - text: Licence Realestatify
-            icon: patch-check
+            icon: badge-check
           - text: Hébergement du site Web
             icon: database-check
           - text: Sécurisé maximale
             icon: shield-check
           - text: Responsive
-            icon: phone
+            icon: smartphone
           - text: Référencement soigné
-            icon: search-heart
+            icon: search-check
           - text: Accessible à tous
-            icon: universal-access-circle
+            icon: circle-person-arms-spread
           - text: Conforme au RGPD
             icon: heart
           - text: Eco-conçu
-            icon: tree
+            icon: tree-deciduous
           - text: Maintenance du site Web
-            icon: clock-history
+            icon: rotate-cw-clock
           - text: Support technique
-            icon: hand-thumbs-up
+            icon: thumbs-up
           - text: Actualité
             icon: check
           - text: Agences
@@ -162,20 +163,22 @@ blocks:
           url: /contact/
           text: Nous contacter
   - type: informations
+    ui:
+      column: 3
     heading:
       surtitle: Options
       title: Ajout de fonctionnalités
       text: Toutes les options sont facturées **10€/mois** HT.
-    column: 3
     items:
-      - icon: cloud-arrow-up
+      - icon: cloud-upload
         title: Images
         text: Hébergement des images sur un CDN garantissant un chargement ultra-rapide et un espace de stockage considérablement étendu.
       - icon: globe
         title: Multilingue
         text: Site Web en plusieurs langues.
   - type: editorial
-    background: true
+    ui:
+      theme: light
     surtitle: Image de marque
     title: Identité et design personnalisé ?
     text: Oui, si vous désirez un design spécifique hors des thèmes proposés gratuitement, notre graphiste pourra dans ce cas intervenir pour réaliser les maquettes. Ceci engendrera un coût supplémentaire au démarage variable en fonction de vos besoins.
