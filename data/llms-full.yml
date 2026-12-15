@@ -1,0 +1,9 @@
+# /llms-full.txt: this body, then the text of every page of the site
+body: |-
+  # Realestatify : texte complet du site
+
+  > Realestatify est une solution clé en main de création de site internet pour les professionnels de l’immobilier, de l’agent indépendant au réseau d’agences. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Ce fichier reprend le texte de chaque page de https://www.realestatify.io/, FAQ comprises. Index : https://www.realestatify.io/llms.txt
+sections:
+  - /

@@ -1,0 +1,58 @@
+# /llms.txt, published by the theme (commons/llms.html)
+body: |-
+  # Realestatify
+
+  > Realestatify est une solution clé en main de création de site internet pour les professionnels de l’immobilier, de l’agent indépendant au réseau d’agences. Sites statiques rapides et sécurisés (Hugo), espace d’administration orienté métier (Sveltia CMS), hébergement, maintenance et support technique inclus. Développé par Un Cinq, à Bordeaux (France).
+
+  Solution éco-conçue, accessible (conçue selon le RGAA) et respectueuse du RGPD : aucun cookie, aucun outil Google.
+
+  ## Pour qui
+
+  - Agent immobilier indépendant : présentation de l’agent et de ses biens
+  - Agents immobiliers associés : biens, agence et membres de l’équipe
+  - Agence immobilière nationale : plusieurs agences et équipes, biens, actualités, en français ou en plusieurs langues
+
+  ## Fonctionnalités
+
+  - Annonces de vente et de location : prix, honoraires, surface, pièces, DPE et GES, galerie photos, localisation, mentions légales ; recherche par filtres ; biens vendus
+  - Agences, équipe (une fiche par agent), actualités, publications
+  - Données structurées schema.org : RealEstateAgent pour l’agence, chaque annonce décrite comme un bien avec son offre (prix) et son agent
+  - Sites précompilés, sans base de données ni extension à mettre à jour : beaucoup moins exposés au piratage qu’un site WordPress
+  - Accessibilité conçue selon le RGAA, éco-conception, aucun cookie
+  - Options (10 € HT par mois chacune) : site multilingue, images sur CDN
+  - [Annonces immobilières](https://www.realestatify.io/les-fonctionnalites/annonces-immobilieres/): Création de fiches détaillées (lieu, informations, diagnostic DPE et GES, galerie photos…).
+  - [Présentation de l’agence](https://www.realestatify.io/les-fonctionnalites/agence/): Lieu(x), contacts et informations.
+  - [Présentation de l’équipe](https://www.realestatify.io/les-fonctionnalites/equipe/): Vous avez la possibilité de présenter chacun de vos collaborateurs…
+  - [Site de démonstration](https://demo.realestatify.io)
+
+  ## Tarifs
+
+  - Installation à partir de 1 800 € HT : thème aux couleurs du client, personnalisation de l’espace d’administration, configuration du nom de domaine
+  - Pack Indépendant : 39 € HT par mois
+  - Pack Associés : 69 € HT par mois (ajoute l’équipe)
+  - Pack International : 99 € HT par mois (plusieurs lieux)
+  - Abonnement mensuel ou annuel, résiliable à tout moment ; nom de domaine au nom du client ; contenus remis gratuitement sur demande dans les 30 jours, en formats ouverts
+  - [Tarifs et forfaits](https://www.realestatify.io/tarifs/)
+
+  ## Avantages
+
+  - [CMS orienté métier](https://www.realestatify.io/les-avantages/cms-oriente-metier/)
+  - [Performance et éco-conception](https://www.realestatify.io/les-avantages/eco-conception/)
+  - [Sécurité](https://www.realestatify.io/les-avantages/securite-maximale/)
+  - [Accessibilité](https://www.realestatify.io/les-avantages/accessible-a-tous/)
+  - [Référencement](https://www.realestatify.io/les-avantages/referencement-soigne/)
+  - [Infrastructure](https://www.realestatify.io/les-avantages/infrastructure/)
+
+  ## Contact
+
+  - E-mail : realestatify@uncinq.dev
+  - Téléphone : +33 6 78 85 86 04
+  - Realestatify est développé par Un Cinq, à Bordeaux (France), pour des clients en France et à l’international.
+  - [Contact, démonstration et devis](https://www.realestatify.io/contact/)
+
+  ## Optional
+
+  - [Texte complet du site](https://www.realestatify.io/llms-full.txt): toutes les pages, FAQ comprises
+  - [Conditions générales de vente](https://www.realestatify.io/cgv/)
+  - [Mentions légales](https://www.realestatify.io/mentions-legales/)
+  - [Politique de confidentialité](https://www.realestatify.io/politique-de-confidentialite/)
